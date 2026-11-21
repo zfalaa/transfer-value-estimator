@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+.venv/
+data/raw/
+.ipynb_checkpoints/
+.DS_Store
