@@ -227,3 +227,4 @@ __marimo__/
 data/raw/
 .ipynb_checkpoints/
 .DS_Store
+practice.py
